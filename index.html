@@ -1,0 +1,106 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Productivity Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Header -->
+        <header class="header">
+            <div>
+                <h1>My Dashboard</h1>
+                <p>Your personal productivity space</p>
+            </div>
+
+            <button id="themeToggle" class="theme-btn">
+                🌙 Dark Mode
+            </button>
+        </header>
+
+        <!-- Greeting -->
+        <section class="greeting card">
+            <h2 id="greetingText">Good Morning!</h2>
+            <p id="dateTime"></p>
+
+            <div class="name-section">
+                <input
+                    type="text"
+                    id="nameInput"
+                    placeholder="Enter your name"
+                >
+                <button id="saveName">Save Name</button>
+            </div>
+        </section>
+
+        <div class="dashboard-grid">
+
+            <!-- Focus Timer -->
+            <section class="card timer-section">
+                <h2>Focus Timer</h2>
+                <p>Stay focused and get things done.</p>
+
+                <div id="timer">25:00</div>
+
+                <div class="timer-controls">
+                    <button id="startBtn">Start</button>
+                    <button id="stopBtn">Stop</button>
+                    <button id="resetBtn">Reset</button>
+                </div>
+            </section>
+
+            <!-- To Do List -->
+            <section class="card todo-section">
+                <h2>My To-Do List</h2>
+
+                <div class="task-input">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="Enter a new task..."
+                    >
+                    <button id="addTaskBtn">Add</button>
+                </div>
+
+                <ul id="taskList"></ul>
+            </section>
+
+            <!-- Quick Links -->
+            <section class="card links-section">
+                <h2>Quick Links</h2>
+
+                <div class="link-input">
+                    <input
+                        type="text"
+                        id="linkName"
+                        placeholder="Website name"
+                    >
+
+                    <input
+                        type="url"
+                        id="linkUrl"
+                        placeholder="https://example.com"
+                    >
+
+                    <button id="addLinkBtn">Add Link</button>
+                </div>
+
+                <div id="quickLinks"></div>
+            </section>
+
+        </div>
+
+        <footer>
+            <p>Made with ❤️ | Personal Productivity Dashboard</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
